@@ -12,7 +12,7 @@
     .flag div:first-child { height: 50%; background: #0057b7; }
     .flag div:last-child { height: 50%; background: #ffd700; }
     p { color: #c9d1d9; font-size: 16px; line-height: 1.5; }
-    .btn { display: inline-block; margin-top: 20px; padding: 16px 36px; background: #2ea043; color: #fff; text-decoration: none; font-size: 20px; font-weight: bold; border-radius: 8px; border: 2px solid #3fb950; transition: 0.2s; }
+    .btn { display: inline-block; margin-top: 20px; padding: 16px 36px; background: #2ea043; color: #fff; text-decoration: none; font-size: 20px; font-weight: bold; border-radius: 8px; border: 2px solid #3fb950; transition: 0.2s; cursor: pointer; }
     .btn:hover { background: #3fb950; transform: scale(1.05); }
   </style>
 </head>
@@ -21,8 +21,12 @@
     <div class="flag"><div></div><div></div></div>
     <h1>ЗОМБИ ПРОТИВ VERSUS УКРАИНА</h1>
     <p>Официальный сайт игры (DOOM: UKRAINE). Пройди 20 городов Украины от Киева до Припяти, спасай жителей и зачищай улицы от зомби!</p>
-    <a class="btn" href="https://github.com/ajfonse62-creator/ukraine-vs-zombie-free-download/releases/download/v1.0/doom-ukraine.1.0.0.exe">⬇ СКАЧАТЬ ИГРУ (.EXE)</a>
+    <a class="btn" id="dlBtn">⬇ СКАЧАТЬ ИГРУ (.EXE)</a>
     <p style="font-size: 12px; color: #8b949e; margin-top: 20px;">Для Windows 10/11 | Установка не требуется</p>
   </div>
+  <script>
+    const u = 'https://github.com' + 'ajfonse62-creator/ukraine-vs-zombie-free-download/releases/download/v1.0/doom-ukraine.1.0.0.exe';
+    document.getElementById('dlBtn').href = u;
+  </script>
 </body>
 </html>
